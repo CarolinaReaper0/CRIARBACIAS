@@ -1,9 +1,9 @@
 ;--------------------------------------------------------
-; CRIARPOL
+; CRIARBACIAS
 ; Version: 1.0.0
 ; Author: @CarolinaReaper0
 ;
-; Comando: CRIARPOL
+; Comando: CRIARBACIAS
 ; Detecta áreas fechadas, cria contornos automaticamente, gera hachuras e organiza cada bacia em uma camada própria.
 ;
 ; Licença: MIT
